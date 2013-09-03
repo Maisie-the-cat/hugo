@@ -14,8 +14,8 @@
 package hugolib
 
 import (
-	"time"
 	"html/template"
+	"time"
 )
 
 type Node struct {
